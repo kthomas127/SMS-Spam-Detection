@@ -3,5 +3,6 @@ pandas
 matplotlib
 seaborn
 tensorflow
+tf-keras
 scikit-learn
 tensorflow-hub
